@@ -1,4 +1,4 @@
 - Deutsch
-  - [Schnellstart](/de/Schnellstart.md)
+  - [Schnellstart](Schnellstart.md)
 - English
-  - [Getting Started](/de/Schnellstart.md)
+  - [Getting Started](Getting Started.md)
