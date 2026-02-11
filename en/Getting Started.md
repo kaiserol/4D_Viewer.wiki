@@ -1,2 +1,0 @@
-# Installation
-The simplest way to download the 4D-Viewer is via the [Releases](https://github.com/kaiserol/4D_Viewer/releases/) page on GitHub. Download and install the file `4D_Viewer_[VERSION].jar`; This should work on all major operating systems (Windows, MacOS, Linux) with no prerequisites other than a working installation **Java 20 or higher**. One such distribution of the Java programming language is available free of charge at [openjdk.org](https://openjdk.org/projects/jdk/25/).

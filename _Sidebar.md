@@ -1,4 +1,0 @@
-- Deutsch
-  - [Schnellstart](Schnellstart.md)
-- English
-  - [Getting Started](Getting Started.md)
