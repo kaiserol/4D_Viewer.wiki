@@ -9,5 +9,3 @@ Welcome to the Wiki for the 4DViewer project. Here you will find useful informat
 **Note**: This Wiki is a work in progress; The final goal lies in providing a full "User Manual" for the Software.
 
 <img alt="Current Version of the 4D Viewer" src="https://github.com/user-attachments/assets/b068db39-d261-4389-85ba-23ba3ddf5589" />
-
-test
