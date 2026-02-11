@@ -1,5 +1,3 @@
-# 4D Viewer-Wiki (WIP)
-
 Wilkommen auf den Wikiseiten für das 4DViewer-Projekt. Hier finden Sie nützliche Informationen zur Installation und Verwendung der Software.
 **Wichtig**: Noch ist das Wiki unvollständig; Das Ziel ist, eines Tages eine vollständige "Bedienungsanleitung" bereitzustellen.
 

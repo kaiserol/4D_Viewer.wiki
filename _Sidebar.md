@@ -1,0 +1,4 @@
+- Deutsch
+  - [Schnellstart](/de/Schnellstart.md)
+- English
+  - [Getting Started](/de/Schnellstart.md)
