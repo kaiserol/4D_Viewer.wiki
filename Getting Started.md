@@ -31,8 +31,7 @@ When opening a directory, 4D-Viewer generally expects the names of the image fil
 
 Once you select a directory containing valid images, the software will open it and display the first frame.  You can now use the two scroll bars above and to the left of the image viewing area to navigate through the recordings:
 
-
-<img alt="A screenshot of the 4D Viewer UI showing a loaded project; The scrollbars for time and level are highlighted." src="./images/project-opened.png">
+[<img alt="A screenshot of the 4D Viewer UI showing a loaded project; The scrollbars for time and level are highlighted." src="./images/project-opened.png">](./images/project-opened.png)
 
 
 If everything worked up until this point, then you have successfully installed the application! Next, you might want to try out customizing some [Settings] or the [Image Editing] features.
