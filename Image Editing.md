@@ -2,7 +2,9 @@ The 4D-Viewer offers basic image editing functionality. Most of the features lis
 
 # The "Edit" Tab
 This is the first tab of the tabbed pane visible to the left of the image viewer. It contains all of the "basic" features which modify the entire workspace mentioned above:
+
 [<img src="./images/editing-features.png" alt="A screenshot of the upper half of the 'Edit' tab.">](./images/editing-features.png)
+
 - **Mirror Horizontally/Mirror Vertically**: Allows you to mirror all images along the X- or Y-Axis.
 - **Brightness**: Scale from 0% to 200%, default 100%. Allows you to brighten or dim all images as needed.
 - **Contrast**: Scale from 0% to 200%, default 100%. This value is used to scale color values of the images to increase or decrease contrast between them.
@@ -10,4 +12,5 @@ This is the first tab of the tabbed pane visible to the left of the image viewer
 - **Rotation**: Integer Range from 0° up to 359° determining a rotation transform to apply to all images. Note that this may sometimes cause the corners of the images to be cut off.
 
 Apart from these editing features, the tab also contains a snapshot counter, a button which allows you to take a snapshot of the currently displayed image, and one that allows you to jump to the directory in which snapshots for the current projects are saved in your operating systems' default file explorer:
+
 [<img src="./images/snapshot-buttons.png" alt="A screenshot of the lower half of the 'Edit' tab.">](./images/snapshot-buttons.png)
