@@ -5,6 +5,7 @@ First check whether you already have a supported Java version installed. For thi
 - On Windows, press `Win + R`, type in "cmd", and hit "Enter"
 - On MacOS, open the app `Terminal`.
 - On Linux, start `bash` (Or whatever shell you may be using)
+
 Now, enter `java -version` and hit Enter. If the command succeeds and prints a version number **>=20**, you may proceed to the next step. If not, you can install Java free of charge either from [openjdk.org](https://openjdk.org) or [oracle.com](https://www.oracle.com/java/technologies/downloads/).
 
 # Downloading And Starting The 4D-Viewer
