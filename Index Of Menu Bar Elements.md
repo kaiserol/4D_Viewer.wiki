@@ -1,4 +1,4 @@
-This page contains a list of several items accessible via the main menu bar; Some of these are only able to be accessed this way and are not complex enough to warrant their own wiki page, which is the reason for this page.
+This page contains a list of several items accessible via the main menu bar; Some of these are only able to be accessed this way and are not complex enough to warrant their own wiki page, which is the reason for this page's existence.
 
 # Section: "Project"
 - **Open Project**: Opens the dialog to select a new Project; Same as the "Open Project" button in the main GUI. 
