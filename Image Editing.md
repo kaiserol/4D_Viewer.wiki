@@ -12,10 +12,12 @@ This is the first tab of the tabbed pane visible to the left of the image viewer
 - **Contrast**: Scale from 0% to 200%, default 100%. This value is used to scale color values of the images to increase or decrease contrast between them.
 - **Zoom**: Scale from 100% to 500%, default 100%. Note that the image remains centered within the image area while zooming.
 - **Rotation**: Integer Range from 0° up to 359° determining a rotation transform to apply to all images. Note that this may sometimes cause the corners of the images to be cut off.
+  - For **90-Degree Rotations**, there are shortcuts provided both in the top menu bar (In the section "Edit") as well as via the keyboard shortcuts `Alt+Shift+Right` (For a 90-degree clockwise rotation) and `Alt+Shift+Left` (For a 90-degree counterclockwise rotation). You may also want to take a look at the [[Index Of Menu Bar Elements]].
 
 Apart from these editing features, the tab also contains a snapshot counter, a button which allows you to take a snapshot of the currently displayed image, and one that allows you to jump to the directory in which snapshots for the current projects are saved in your operating systems' default file explorer:
 
 [<img src="./images/snapshot-buttons.png" alt="A screenshot of the lower half of the 'Edit' tab.">](./images/snapshot-buttons.png)
+
 
 # The "Markers" Tab
 Markers are a utility to highlight and keep track of cell developments visually. They come in various shapes (Rectangles, Ellipses, Triangles and Arrows), can be labeled, work as anchors and can be edited in an intuitive manner.
